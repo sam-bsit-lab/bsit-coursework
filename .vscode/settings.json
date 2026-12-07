@@ -1,3 +1,10 @@
 {
-    "cmake.sourceDirectory": "D:/Projects/Learning/bsit-coursework/local-practice/CMPS-2143/cardGame"
+  "cmake.sourceDirectory": "D:/Projects/Learning/bsit-coursework/local-practice/CMPS-2143/cardGame",
+  "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/c++.exe",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/local-practice/CMPS-2143/cardGame/build/compile_commands.json",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/CMPS_2143/Assignments/P01/include",
+    "${workspaceFolder}/local-practice/CMPS-2143/cardGame/include",
+    "${workspaceFolder}/local-practice/CMPS-2143/cardGame/build/_deps/ftxui-src/include"
+  ]
 }

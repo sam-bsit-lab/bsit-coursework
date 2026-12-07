@@ -10,7 +10,7 @@ and adds any winnings to your credits.
 From the main repository folder, run these commands in PowerShell.
 These use an MSYS2 UCRT64 installation at C:\msys64:
 
-    cd Assignments/P01
+    cd CMPS_2143/Assignments/P01
     C:\msys64\ucrt64\bin\cmake.exe -S . -B build -G Ninja -DCMAKE_CXX_COMPILER=C:/msys64/ucrt64/bin/c++.exe -DCMAKE_MAKE_PROGRAM=C:/msys64/ucrt64/bin/ninja.exe
     C:\msys64\ucrt64\bin\cmake.exe --build build
 
